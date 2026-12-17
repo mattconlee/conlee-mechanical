@@ -1,0 +1,76 @@
+ICONS = {
+ 'chiller': '<rect x="2.5" y="6.5" width="19" height="11" rx="1.5"/><circle cx="7.5" cy="12" r="2.6"/><circle cx="16.5" cy="12" r="2.6"/><path d="M10.1 12h3.8M5 17.5v3M19 17.5v3M9 4h6"/>',
+ 'ahu': '<rect x="2.5" y="6" width="19" height="12" rx="1"/><circle cx="15.5" cy="12" r="3.6"/><path d="M15.5 8.4v7.2M11.9 12h7.2M6 9v6M8.7 9v6"/>',
+ 'duct': '<path d="M2.5 7.5h10a6 6 0 0 1 6 6v8"/><path d="M2.5 14h8a1.5 1.5 0 0 1 1.5 1.5v6"/><path d="M2.5 6v9.5M11 21.5h9"/>',
+ 'valve': '<path d="M2 13h4M18 13h4"/><path d="M6 9v8l12-8v8z"/><path d="M12 13V5M8.5 5h7"/>',
+ 'faucet': '<path d="M3.5 9.5h9a4.5 4.5 0 0 1 4.5 4.5v1"/><path d="M8 9.5v-3M5 6.5h6M3.5 8v3"/><path d="M17 18.2c0 1.2-.7 2.3-1.6 2.3s-1.6-1.1-1.6-2.3c0-1 1.6-2.7 1.6-2.7s1.6 1.7 1.6 2.7z" transform="translate(1.6 0)"/>',
+ 'flame': '<path d="M12 21.5c-3.9 0-6.5-2.6-6.5-6.2 0-3.4 2.3-5.4 3.5-8.3.7 1.6 1.6 2.6 2.7 3 .2-2.6 1.4-5.2 3.3-7.5.4 3.6 3.5 6.3 3.5 11.1 0 4.5-2.6 7.9-6.5 7.9z"/><path d="M12 21.5c-1.6 0-2.8-1.1-2.8-2.7 0-1.6 1.4-2.6 2-3.9.9 1.3 3.6 2.3 3.6 4 0 1.5-1.2 2.6-2.8 2.6z"/>',
+ 'snow': '<path d="M12 2.5v19M3.8 7.2l16.4 9.6M3.8 16.8l16.4-9.6"/><path d="m9.5 4 2.5 2 2.5-2M9.5 20l2.5-2 2.5 2"/>',
+ 'gauge': '<path d="M4 18a8.5 8.5 0 1 1 16 0"/><path d="m12 13.5 4-5"/><circle cx="12" cy="14" r="1.2"/><path d="M6.5 18h11"/>',
+ 'chip': '<rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/>',
+ 'wrench': '<path d="M14.5 6.5a4 4 0 0 0 5 5l-9 9a2.1 2.1 0 0 1-3-3l9-9a4 4 0 0 1-2-2z"/><path d="m17.5 3.5-3 3 .5 2.5 2.5.5 3-3"/>',
+ 'shield': '<path d="M12 2.8 4.5 5.8V12c0 4.8 3.2 7.8 7.5 9.2 4.3-1.4 7.5-4.4 7.5-9.2V5.8z"/><path d="m8.6 12 2.4 2.4 4.4-4.8"/>',
+ 'hardhat': '<path d="M2 18h20"/><path d="M4 18v-2a8 8 0 0 1 16 0v2"/><path d="M9.5 8.6V7a2.5 2.5 0 0 1 5 0v1.6"/><path d="M9.6 9.6 8.6 14M14.4 9.6l1 4.4"/>',
+ 'bolt': '<circle cx="12" cy="12" r="9.2"/><path d="m13.2 6.2-4.4 6.6h4.4l-1.8 5"/>',
+ 'blueprint': '<path d="M3 5.5a2 2 0 0 1 2-2h2v15H5a2 2 0 0 0-2 2z"/><path d="M3 20.5v-15M7 3.5h14v17H5"/><path d="M10.5 7.5h7v9h-7zM10.5 12h3.5v4.5"/>',
+ 'cube': '<path d="m12 2.5 8.5 4.8v9.4L12 21.5l-8.5-4.8V7.3z"/><path d="m3.5 7.3 8.5 4.8 8.5-4.8M12 12.1v9.4"/>',
+ 'spool': '<path d="M2.5 9h8.5a3.5 3.5 0 0 1 3.5 3.5v9"/><path d="M2.5 15H7a1 1 0 0 1 1 1v5.5"/><path d="M2.5 7v10M6 21.5h10.5"/><path d="m18 2.5 1 2.3 2.5.9-2.5.9-1 2.3-1-2.3-2.5-.9 2.5-.9z"/>',
+ 'factory': '<path d="M2.5 21.5V11l5 3v-3l5 3v-3l5 3V3.5h4v18z"/><path d="M6 18h2M11 18h2M16 18h2"/>',
+ 'school': '<path d="M12 3.5 2.5 8.5 12 13.5l9.5-5z"/><path d="M6 10.5v5.3c0 1.5 2.7 3.2 6 3.2s6-1.7 6-3.2v-5.3"/><path d="M21.5 8.5v6"/>',
+ 'hospital': '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 7.5v9M7.5 12h9"/>',
+ 'station': '<path d="M2.5 21.5h19M3.5 21.5V9.5L12 4l8.5 5.5v12"/><path d="M7 21.5V13h10v8.5M7 16h10M7 18.8h10"/>',
+ 'server': '<rect x="3.5" y="3" width="17" height="7" rx="1.2"/><rect x="3.5" y="14" width="17" height="7" rx="1.2"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/>',
+ 'building': '<path d="M2 21.5h20M4.5 21.5V5L12 3v18.5M12 8h7.5v13.5"/><path d="M7.5 8h1.5M7.5 12h1.5M7.5 16h1.5M15 12h1.5M15 16h1.5"/>',
+ 'gov': '<path d="M3 21.5h18M4.5 18.5h15M12 2.8 3.5 7.5h17z"/><path d="M6.5 10v8.5M10.2 10v8.5M13.8 10v8.5M17.5 10v8.5"/>',
+ 'flask': '<path d="M9 2.5h6M10 2.5v6.2L4.6 18.5A2 2 0 0 0 6.4 21.5h11.2a2 2 0 0 0 1.8-3L14 8.7V2.5"/><path d="M7 14.5h10"/>',
+ 'phone': '<path d="M5 3.5h3.5l2 5L8 10a11.5 11.5 0 0 0 6 6l1.5-2.5 5 2v3.5a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 5.5a2 2 0 0 1 2-2z"/>',
+ 'mail': '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/>',
+ 'pin': '<path d="M12 21.5s-7-6.3-7-11.5a7 7 0 0 1 14 0c0 5.2-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.5"/>',
+ 'clock': '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>',
+ 'check': '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+ 'arrow': '<path d="M4 12h15.5M13.5 6l6 6-6 6"/>',
+ 'arrowl': '<path d="M20 12H4.5M10.5 6l-6 6 6 6"/>',
+ 'chev': '<path d="m6 9 6 6 6-6"/>',
+ 'chevr': '<path d="m9 6 6 6-6 6"/>',
+ 'menu': '<path d="M3 6.5h18M3 12h18M3 17.5h18"/>',
+ 'close': '<path d="m6 6 12 12M18 6 6 18"/>',
+ 'plus': '<path d="M12 5v14M5 12h14"/>',
+ 'users': '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20.5a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.2a6.5 6.5 0 0 1 3.5 6.3"/>',
+ 'award': '<circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7.5 5-3 5 3-1.5-7.5"/>',
+ 'cal': '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+ 'doc': '<path d="M6 2.5h8l4 4v15H6z"/><path d="M14 2.5v4h4M9 12h6M9 15.5h6M9 19h3.5"/>',
+ 'upload': '<path d="M12 15.5V4M7 9l5-5 5 5"/><path d="M4 15.5v4.5h16v-4.5"/>',
+ 'play': '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor" stroke="none"/>',
+ 'pause': '<path d="M8.5 5.5v13M15.5 5.5v13" stroke-width="2.6"/>',
+ 'alert': '<path d="M12 3 2 20.5h20z"/><path d="M12 10v4.5M12 17.5h.01"/>',
+ 'truck': '<path d="M2 6h11.5v10H2zM13.5 9.5h4l4 4.5v2h-8"/><circle cx="6" cy="17.5" r="2"/><circle cx="17.5" cy="17.5" r="2"/>',
+ 'clipboard': '<rect x="5" y="4" width="14" height="17.5" rx="2"/><path d="M9 2.5h6v3H9z"/><path d="m8.5 11 1.5 1.5 3-3M14.5 11.5h1.5M8.5 16.5l1.5 1.5 3-3M14.5 17h1.5"/>',
+ 'linkedin': '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5c0-1.7 1.2-3 2.8-3s2.7 1.1 2.7 3V17"/>',
+ 'target': '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/>',
+ 'layers': '<path d="m12 3 9.5 5-9.5 5-9.5-5z"/><path d="m2.5 12.5 9.5 5 9.5-5M2.5 16.5l9.5 5 9.5-5"/>',
+ 'drop': '<path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/><path d="M9 14.5a3 3 0 0 0 3 3"/>',
+ 'wind': '<path d="M3 8.5h10.5a2.5 2.5 0 1 0-2.5-2.5"/><path d="M3 12.5h15.5a2.5 2.5 0 1 1-2.5 2.5"/><path d="M3 16.5h7"/>',
+ 'thermo': '<path d="M10 14.5V5a2 2 0 0 1 4 0v9.5a4 4 0 1 1-4 0z"/><path d="M12 9v8"/>',
+ 'search': '<circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.5-4.5"/>',
+ 'grad': '<path d="M4 19.5h16M6 19.5V11M18 19.5V11M10 19.5V14h4v5.5"/><path d="M12 3.5 3 9h18z"/>',
+ 'graph': '<path d="M3.5 3.5v17h17"/><path d="m7 15 4-5 3.5 3 5-7"/>',
+ 'leafless': '<path d="M12 21.5V12M12 12c0-4 3-7.5 8-8.5-.3 5-3.6 8.3-8 8.5zM12 15c0-3-2.3-5.6-6.5-6.3.2 3.9 2.8 6.2 6.5 6.3z"/>',
+ 'link': '<path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/>',
+ 'copy': '<rect x="8.5" y="8.5" width="12" height="12" rx="2"/><path d="M15.5 8.5V5a1 1 0 0 0-1-1h-10a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1H8"/>',
+ 'pressure': '<circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/>',
+ 'heart': '<path d="M12 20.5s-8-4.6-8-11a4.5 4.5 0 0 1 8-2.8 4.5 4.5 0 0 1 8 2.8c0 6.4-8 11-8 11z"/>',
+ 'book': '<path d="M4 4.5h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4.5h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/>',
+ 'van': '<path d="M2.5 7h12l4 4h3v5.5h-19z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M14.5 7v4h4"/>',
+}
+
+def sprite():
+    out = ['<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>']
+    for k, v in ICONS.items():
+        out.append(f'<symbol id="i-{k}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{v}</symbol>')
+    out.append('</defs></svg>')
+    return ''.join(out)
+
+def ico(name, cls=''):
+    assert name in ICONS, name
+    c = f'ico {cls}'.strip()
+    return f'<svg class="{c}" aria-hidden="true"><use href="#i-{name}"/></svg>'

@@ -1,0 +1,6 @@
+# Concept/demo site: keep it out of search results.
+# Remove this line before moving the site to a client's real domain.
+Header set X-Robots-Tag "noindex, nofollow"
+
+DirectoryIndex index.html
+Options -Indexes
